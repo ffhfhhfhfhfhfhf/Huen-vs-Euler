@@ -1,9 +1,9 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-# =========================
+
 # Euler and Heun methods
-# =========================
+
 
 def euler(f, t0, y0, h, t_end):
     N = int(np.round((t_end - t0) / h))
@@ -30,9 +30,9 @@ def heun(f, t0, y0, h, t_end):
     return t, y
 
 
-# =========================
+
 # ODE definitions f(t, y)
-# =========================
+
 
 # ODE 6: 10y' - y = t, [0,1], y(0) = 2
 # => y' = (y + t)/10
@@ -50,9 +50,9 @@ def f13(t, y):
     return -y + 0.5 * t**2 + 2* t
 
 
-# =========================
+
 # Analytical solutions
-# =========================
+
 
 # From your Part A work:
 
@@ -69,9 +69,9 @@ def y13_exact(t):
     return 3.0 * np.exp(-t) + 0.5 * t**2 + t - 1.0
 
 
-# =========================
+
 # Helper: run one ODE with all h
-# =========================
+
 
 def run_ode(f, y_exact, t0, y0, t_end, step_sizes, ode_label):
     errors_euler = []
@@ -129,9 +129,9 @@ def run_ode(f, y_exact, t0, y0, t_end, step_sizes, ode_label):
         print(f'{h:.5f}\t{e_e:.6e}\t{e_h:.6e}')
 
 
-# =========================
+
 # Main script
-# =========================
+
 
 if __name__ == "__main__":
     # From project: L is interval length, L' = L/10
